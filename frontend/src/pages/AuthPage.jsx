@@ -156,7 +156,7 @@ export default function AuthPage({ onLogin }) {
             <p className="font-semibold text-gold-200">Tài khoản dùng thử (mật khẩu: 123456)</p>
             <p>Admin: admin@gmail.com</p>
             <p>Chủ khách sạn: hotel1@gmail.com</p>
-            <p>Khách du lịch: du@student.ptithcm.edu.vn</p>
+            <p>Khách du lịch: khach1@gmail.com</p>
           </div>
         </div>
 
