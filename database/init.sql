@@ -130,24 +130,24 @@ VALUES (
     TRUE
   ),
   (
-    'Nguyễn Quang Dự',
-    'du@student.ptithcm.edu.vn',
+    'Khách Hàng A',
+    'khach1@gmail.com',
     '0900000003',
     '$2a$10$examplehashguest',
     'guest',
     TRUE
   ),
   (
-    'Nguyễn Văn Đăng Quang',
-    'quang@student.ptithcm.edu.vn',
+    'Khách Hàng B',
+    'khach2@gmail.com',
     '0900000006',
     '$2a$10$examplehashguest',
     'guest',
     TRUE
   ),
   (
-    'Nguyễn Phúc Thịnh',
-    'thinh@student.ptithcm.edu.vn',
+    'Khách Hàng C',
+    'khach3@gmail.com',
     '0900000007',
     '$2a$10$examplehashguest',
     'guest',
@@ -418,7 +418,7 @@ INSERT INTO bookings (
 VALUES (
     5,
     1,
-    'Nguyễn Quang Dự',
+    'Khách Hàng A',
     '0900000003',
     '2026-12-10',
     '2026-12-12',
@@ -430,7 +430,7 @@ VALUES (
   (
     6,
     4,
-    'Nguyễn Văn Đăng Quang',
+    'Khách Hàng B',
     '0900000006',
     '2026-12-15',
     '2026-12-17',
@@ -442,7 +442,7 @@ VALUES (
   (
     7,
     7,
-    'Nguyễn Phúc Thịnh',
+    'Khách Hàng C',
     '0900000007',
     '2026-12-20',
     '2026-12-22',
