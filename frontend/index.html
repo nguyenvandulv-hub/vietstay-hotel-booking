@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="VietStay - Đặt phòng khách sạn trực tuyến nhanh chóng, thanh toán VietQR tức thì." />
+    <title>VietStay — Đặt phòng khách sạn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#EFF4FF', 100: '#DBE6FE', 200: '#BFDBFE', 500: '#3B82F6',
+                600: '#1E40AF', 700: '#1E3A8A', 800: '#172E6E', 900: '#0F1F4D',
+                DEFAULT: '#1E3A8A',
+              },
+              gold: {
+                50: '#FEF9E7', 100: '#FDF0C4', 200: '#F5D98A', 500: '#CA8A04',
+                600: '#A16207', 700: '#854D0E', DEFAULT: '#A16207',
+              },
+              ink: '#0F172A',
+              surface: '#F8FAFC',
+              muted: '#E9EEF5',
+            },
+            fontFamily: {
+              sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+              display: ['"Playfair Display"', 'Georgia', 'serif'],
+            },
+            boxShadow: {
+              card: '0 1px 2px rgba(15,23,42,.04), 0 4px 16px rgba(15,23,42,.06)',
+              lift: '0 18px 40px -12px rgba(30,58,138,.28)',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Be Vietnam Pro', system-ui, sans-serif; }
+      input[type='date']::-webkit-calendar-picker-indicator { cursor: pointer; opacity: .6; }
+
+      @keyframes rise { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: none; } }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.96); } to { opacity: 1; transform: none; } }
+      @keyframes shimmer { 100% { transform: translateX(100%); } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+
+      .anim-rise { animation: rise .45s cubic-bezier(.34, 1.4, .64, 1) both; }
+      .anim-fade { animation: fade .25s ease-out both; }
+      .anim-pop { animation: pop .28s cubic-bezier(.2, .9, .3, 1.15) both; }
+
+      .skeleton { position: relative; overflow: hidden; background: #E9EEF5; }
+      .skeleton::after {
+        content: ''; position: absolute; inset: 0; transform: translateX(-100%);
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,.65), transparent);
+        animation: shimmer 1.4s infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: .01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: .01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-surface text-slate-700 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
